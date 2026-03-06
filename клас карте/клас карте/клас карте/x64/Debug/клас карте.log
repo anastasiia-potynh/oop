@@ -1,0 +1,6 @@
+﻿  клас карте.cpp
+C:\Users\Yoga\Desktop\ооп\клас карте\клас карте\клас карте.cpp(67,17): warning C4566: character represented by universal-character-name '\u0103' cannot be represented in the current code page (1251)
+C:\Users\Yoga\Desktop\ооп\клас карте\клас карте\клас карте.cpp(67,17): warning C4566: character represented by universal-character-name '\u021B' cannot be represented in the current code page (1251)
+C:\Users\Yoga\Desktop\ооп\клас карте\клас карте\клас карте.cpp(69,17): warning C4566: character represented by universal-character-name '\u0103' cannot be represented in the current code page (1251)
+C:\Users\Yoga\Desktop\ооп\клас карте\клас карте\клас карте.cpp(69,17): warning C4566: character represented by universal-character-name '\u021B' cannot be represented in the current code page (1251)
+  клас карте.vcxproj -> C:\Users\Yoga\Desktop\ооп\клас карте\клас карте\x64\Debug\клас карте.exe

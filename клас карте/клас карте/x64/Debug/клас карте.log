@@ -1,0 +1,3 @@
+﻿  клас карте.cpp
+C:\Users\Yoga\Desktop\poo\клас карте\клас карте\клас карте.cpp(108,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  клас карте.vcxproj -> C:\Users\Yoga\Desktop\poo\клас карте\x64\Debug\клас карте.exe

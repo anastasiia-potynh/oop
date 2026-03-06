@@ -1,0 +1,3 @@
+﻿  клас компания.cpp
+C:\Users\Yoga\Desktop\poo\клас компания\клас компания\клас компания.cpp(77,41): warning C4244: 'return': conversion from 'unsigned __int64' to 'float', possible loss of data
+  клас компания.vcxproj -> C:\Users\Yoga\Desktop\poo\клас компания\x64\Debug\клас компания.exe
